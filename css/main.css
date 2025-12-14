@@ -1,0 +1,182 @@
+* {
+    font-family: sans-serif;
+}
+
+/* Header */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    flex-wrap: wrap;
+}
+
+/* Rubrik */
+#head-text {
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Navigering */
+.nav-bar {
+    justify-content: space-between;
+    align-items: center;
+    font-size: larger;
+    padding: 10px 40px;
+}
+
+.nav-bar ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-bar a {
+    color: black;
+    text-decoration: none;
+}
+
+/* Bild under nav */
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* Main till höger */
+main {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+}
+
+/* Rubrik för våra djur */
+#our-animals {
+    display: flex;
+    font-weight: bold;
+    padding: 40px 40px;
+}
+
+/* Sökfält */
+.side-bar {
+    display: grid;
+    padding: 10px 40px;
+}
+
+#favourite-animal {
+    font-size: large;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Bilder till höger av sidan */
+.animals {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Djurboxar */
+.animal-box {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+}
+
+/* Bilder på våra djur */
+article img {
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+}
+
+/* Wikipedia länkar */
+.wiki-link {
+    color: black;
+    text-decoration: none;
+}
+
+/* Information om oss */
+.info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 20px 40px;
+    border: 2px solid black;
+    border-radius: 8px;
+    margin-top: 50px;
+}
+
+/* Footer */
+.footer-end {
+    display: grid;
+    margin-top: 50px;
+    padding: 10px 40px;
+}
+
+/* Tabletanpassning */
+@media screen and (max-width: 1000px) {
+    .animals {
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+    }
+
+    .nav-bar {
+        flex-direction: column;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .animal-box {
+        width: 70%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    #our-animals {
+        justify-content: center;
+    }
+
+    .header-top {
+        justify-content: center;
+    }
+}
+
+/* Mobilanpassning */
+@media screen and (max-width: 768px) {
+    .animals,
+    main {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .nav-bar,
+    .header-top {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .animal-box {
+        width: 70%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    #our-animals {
+        justify-content: center;
+    }
+
+    .info {
+        grid-template-columns: 1fr;
+        justify-content: center;
+    }
+}
+

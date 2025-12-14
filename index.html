@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Animal World</title>
+    <link href="css/main.css" rel="stylesheet">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!--Navigering samt rubrik-->
+    <header class="header-top">
+    <h1 id="head-text">Alex Animal World</h1>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="#our-animals">VÅRA DJUR</a></li>
+                <li><a href="#openingtimes">ÖPPETTIDER</a></li>
+                <li><a href="#about">OM OSS</a></li>
+                <li><a href="#support">STÖD OSS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--Herobild på en flock vargar-->
+    <div class="hero-image">
+        <img src="assets/Pack of wolves.jpg" alt="En flock med vargar"/>
+    </div>
+
+    <!--Rubrik ovanför vår main-->
+    <div id="our-animals">
+        <h2>Våra djur</h2>
+    </div>
+
+    <!--Huvudinnehåll med alla djur-->
+    <main>
+        
+        <!--Sökfält till vänster för alla djur-->
+        <aside class="side-bar">
+                <form>
+                <label id="favourite-animal" for="animal">Hitta ditt favoritdjur</label>
+                <input id="animal" name="animal" list="animal-list" placeholder="Välj eller skriv namn">
+                
+                <datalist id="animal-list">
+                    <option value="Björn">
+                    <option value="Bäver">
+                    <option value="Djärv">
+                    <option value="Lodjur">
+                    <option value="Räv">
+                    <option value="Varg">
+                    <option value="Uggla">
+                    <option value="Älg">
+                </datalist>
+            </form>
+        </aside>
+
+        <!--Våra djur till höger-->
+        <section class="animals">
+            
+            <article class="animal-box">
+
+                <img src="assets/Kelly the lynx.jpg" alt="Kelly, ett lodjur">
+                <p><strong>Namn:</strong> Kelly</p>
+                <p><strong>Födelseår:</strong> 2022</p>
+                <p><strong>Typ:</strong> Lodjur / Lynx lynx</p>
+                <p><strong>Färg:</strong> Rödspräckig</p>
+                <p>
+                    <strong>Beskrivning:</strong> Kelly är ett lodjur som är 3 år gammalt. Kelly är social för att vara lodjur och syns ofta 
+                    närma sig besökarna. Kelly älskar sol, men gömmer sig ofta under någon gran när regnet tittar fram.<br><br>
+                    <a class="wiki-link" href="https://sv.wikipedia.org/wiki/Lodjur" target="_blank">Läs mer här</a>
+                </p>
+
+            </article>
+
+            <article class="animal-box">
+
+                <img src="assets/Morpheus the wolf.jpg" alt="Morpheus, en varg">
+                <p><strong>Namn:</strong> Morpheus</p>
+                <p><strong>Födelseår:</strong> 2019</p>
+                <p><strong>Typ:</strong> Varg / Canis lupus</p>
+                <p><strong>Färg:</strong> Grå / Vit</p>
+                <p>
+                    <strong>Beskrivning:</strong> Morpheus är en varg som är 6 år gammal. Han har precis blivit alfahane i flocken. Han leder nu sin 
+                    vargfamilj på dagliga äventyr och löser en hel del interna stridigheter. <br> 
+                    <strong>Tips!</strong> Titta österut (höger) i parken där vargarna ofta ses till! <br><br>
+                    <a class="wiki-link" href="https://sv.wikipedia.org/wiki/Varg" target="_blank">Läs mer här</a>
+                </p>       
+
+            </article>
+
+            <article class="animal-box">
+                <img src="assets/Brutus the Wolverine.jpg" alt="Brutus, en Järv">
+                <p><strong>Namn:</strong> Brutus</p>
+                <p><strong>Födelseår:</strong> 2020</p>
+                <p><strong>Typ:</strong> Järv / Gulo gulo</p>
+                <p><strong>Färg:</strong> Brun</p>
+
+                <p>
+                    <strong>Beskrivning:</strong> Brutus är en järv som är 5 år gammal. Han har hett temperament och gillar inte människor. Brutus 
+                    älskar att bråka med sina skötare, speciellt när det är dags för middag. Mot all förmodan så är han ofta framme för att kika in
+                    besökare. <br><br>
+                    <a class="wiki-link" href="https://sv.wikipedia.org/wiki/J%C3%A4rv" target="_blank">Läs mer här</a>
+                </p>
+
+            </article>
+
+            <article class="animal-box">
+
+                <img src="assets/Scooby the beaver.jpg" alt="Scooby, en bäver">
+                <p><strong>Namn:</strong> Scooby</p>
+                <p><strong>Födelseår:</strong> 2004</p>
+                <p><strong>Typ:</strong> Bäver / Castor fiber</p>
+                <p><strong>Färg:</strong> Brun</p>
+                <p>
+                    <strong>Beskrivning:</strong> Scooby, varav namnet är en skygg 21-årig bäver. Han är en raritet bland våra djur och ses sällan 
+                    till. <br> 
+                    <strong>Utmaning!</strong> Var på vakt och spana efter Scooby! Ibland ses han rusandes över inhägnandet.. förmodligen för att hämta en gren till
+                    sin damm. <br><br>
+                    <a class="wiki-link" href="https://sv.wikipedia.org/wiki/B%C3%A4vrar" target="_blank">Läs mer här</a>
+                </p>
+
+            </article>
+            
+            <article class="animal-box">
+                
+                <img src="assets/Mooses the moose.jpg" alt="Mooses, en älg">
+                <p><strong>Namn:</strong> Mooses</p>
+                <p><strong>Födelseår:</strong> 2016</p>
+                <p><strong>Typ:</strong> Älg / Alces </p>
+                <p><strong>Färg:</strong> Brun</p>
+                <p>
+                    <strong>Beskrivning:</strong> Mooses är en 9-årig gammal älg. Han tycker själv att han är konung av parken. Mooses älskar människor 
+                    och kommer gärna fram för att prata.. eller kanske för maten.<br> 
+                    <strong>Tips!</strong> Köp älg-snacks, då kommer Mooses springandes till dig! <br><br>
+                    <a class="wiki-link" href="https://sv.wikipedia.org/wiki/%C3%84lgar" target="_blank">Läs mer här</a>
+                </p>
+
+            </article>
+            
+            <article class="animal-box">
+
+                <img src="assets/Ursula the owl.jpg" alt="Ursula, en lappuggla">
+                <p><strong>Namn:</strong> Ursula</p>
+                <p><strong>Födelseår:</strong> 2014</p>
+                <p><strong>Typ:</strong> Lappuggla / Strix nebulosa </p>
+                <p><strong>Färg:</strong> Ljusgrå</p>
+                <p>
+                    <strong>Beskrivning:</strong> Ursula är en majestisk 11-årig lappuggla som är större än sin manliga partner. Hon trivs med 
+                    att sova på dagarna och kan ses bland grantopparna. När det är dags för matning sprider Ursula sina stora vingar för att 
+                    dyka mot sitt byte. <br> 
+                    <strong>Tips!</strong> Lyssna efter en serie med pumpande hoande. Då sjunger Ursula eller så är hon bara hungrig.<br><br>
+                    <a class="wiki-link" href="https://sv.wikipedia.org/wiki/Lappuggla" target="_blank">Läs mer här</a>
+                </p>
+
+            </article>
+
+            <article class="animal-box">
+
+                <img src="assets/Naruto the fox.jpg" alt="Naruto, en räv">
+                <p><strong>Namn:</strong> Naruto</p>
+                <p><strong>Födelseår:</strong> 2020</p>
+                <p><strong>Typ:</strong> Rödräv / Vulpes vulpes </p>
+                <p><strong>Färg:</strong> Röd / Vit</p>
+                <p>
+                    <strong>Beskrivning:</strong> Naruto är en busig 5-årig hane. Han gillar att reta upp sin morgontrötta partner Hilma och det 
+                    slutar oftast med att Naruto få fly fältet. Han syns ofta springandes på dagtid och sovandes några timmar på natten. <br>
+                    <strong>Tips!</strong> Kom tidigt på morgonen för att se Naruto reta upp Hilma. <br><br>
+                    <a class="wiki-link" href="https://sv.wikipedia.org/wiki/R%C3%B6dr%C3%A4v" target="_blank">Läs mer här</a>
+                </p>
+
+            </article> 
+            
+            <article class="animal-box">
+
+                <img src="assets/Babro the bear.jpg" alt="Babro, en björn med sina två ungar">
+                <p><strong>Namn:</strong> Babro</p>
+                <p><strong>Födelseår:</strong> 2019</p>
+                <p><strong>Typ:</strong> Brunbjörn / Ursus arctos </p>
+                <p><strong>Färg:</strong> Brun</p>
+                <p>
+                    <strong>Beskrivning:</strong> Babro, en favorit bland besökarna! Hon är en 6år gammal, stor hona men trots detta väldigt lugn.
+                    Babro har precis fått två ungar som är ca 1år gamla. <br> 
+                    <strong>Tips!</strong> Kom till björn inhägnandet runt 11-tiden. Då är 
+                    Babros ungar utvilade och springer gärna runt och leker. <br><br>
+                    <a class="wiki-link" href="https://sv.wikipedia.org/wiki/Brunbj%C3%B6rn" target="_blank">Läs mer här</a>
+                </p>
+
+            </article>             
+            
+        </section>
+
+    </main>
+
+    <!--Företagets information-->
+    <section class="info">
+
+        <div class="info-box" id="openingtimes">
+
+            <h2>Öppettider & kontakt</h2>
+
+            <h3>Öppettider</h3>
+
+            <p>
+                Måndag - Fredag: 08.00-18.00<br>
+                Lördag-Söndag: 10.00-18.00
+            </p>
+
+            <h3>Kontakt & Adress</h3>
+
+            <address>
+                <strong>Adress:</strong> Björnhemsvägen 8, 33195, Uggleholm<br>
+                <strong>Tel:</strong> 0370-19375<br>
+                <strong>Email:</strong> <a href="mailto:info@alexanimalworld.se">info@alexanimalworld.se</a>
+            </address>
+
+        </div>  
+        
+        <div class="info-box" id="about">
+            
+            <h2>Om oss</h2>
+            
+            <p>
+                Alex Animal World är ett zoo som genuint bryr sig om djurens välmående.<br> 
+                Vi tar bara in nordiska djur som av någon anledning inte klarar
+                sig i sitt naturliga element. Exempelvis tjuvjakt, ungar som blivit lämnade av sin mamma eller av hälsoåkommor. <br><br>
+                Hos oss får du lära känna alla nordens djur!
+            </p>
+
+        </div>
+
+        <div class="info-box" id="support">
+
+            <h2>Stöd oss</h2>
+
+            <p>
+                Vill du hjälpa oss i vårt arbete för en bättre värld för våra nordiska djur?<br>
+                Vi är en icke vinstbedrivande organisation som behöver all hjälp vi kan få.<br><br>
+                Bli medlem, volontärjobba hos oss eller swisha ett bidrag till <strong>123 456 789 0</strong> - Varje krona gör skillnad!
+            </p>
+
+        </div>
+        
+    </section>
+
+    <!--Vår footer-->
+    <footer class="footer-end">
+
+        <p>
+            &copy; 2025, Alex Animal World
+        </p>
+
+        <p> 
+            Följ oss:
+            <a id="instagram-link" href="https://www.instagram.com/">Instagram</a>
+        </p>
+
+        </footer>
+    
+</body>
+</html>
